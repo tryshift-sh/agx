@@ -1,6 +1,6 @@
 # agx
 
-## Installation
+## Install CLI
 
 **Homebrew**
 
@@ -13,4 +13,10 @@ brew install agx
 
 ```bash
 curl -fsSL https://agx.tryshift.sh/install.sh | bash
+```
+
+## Install skill
+
+```bash
+npx skills add https://github.com/tryshift-sh/agx --skill agx
 ```
